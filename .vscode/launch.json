@@ -1,0 +1,12 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "type": "java",
+            "name": "Run Recipe App (Backend)",
+            "request": "launch",
+            "mainClass": "com.recipeapp.RecipeApplication",
+            "projectName": "backend"
+        }
+    ]
+}

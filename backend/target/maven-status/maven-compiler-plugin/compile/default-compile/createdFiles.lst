@@ -1,0 +1,14 @@
+com\recipeapp\entity\Recipe.class
+com\recipeapp\repository\RecipeCompletionRepository.class
+com\recipeapp\entity\RecipeCompletion.class
+com\recipeapp\RecipeApplication.class
+com\recipeapp\controller\RecipeUserController.class
+com\recipeapp\entity\UserAchievement.class
+com\recipeapp\repository\AchievementRepository.class
+com\recipeapp\entity\Achievement.class
+com\recipeapp\repository\UserAchievementRepository.class
+com\recipeapp\dto\UserDTO.class
+com\recipeapp\entity\User.class
+com\recipeapp\controller\RecipeController.class
+com\recipeapp\repository\RecipeRepository.class
+com\recipeapp\repository\UserRepository.class

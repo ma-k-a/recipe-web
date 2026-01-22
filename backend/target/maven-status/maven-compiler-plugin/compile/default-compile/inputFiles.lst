@@ -1,0 +1,14 @@
+F:\code\数据库\大作业\backend\src\main\java\com\recipeapp\entity\User.java
+F:\code\数据库\大作业\backend\src\main\java\com\recipeapp\RecipeApplication.java
+F:\code\数据库\大作业\backend\src\main\java\com\recipeapp\entity\UserAchievement.java
+F:\code\数据库\大作业\backend\src\main\java\com\recipeapp\repository\RecipeCompletionRepository.java
+F:\code\数据库\大作业\backend\src\main\java\com\recipeapp\entity\Achievement.java
+F:\code\数据库\大作业\backend\src\main\java\com\recipeapp\entity\Recipe.java
+F:\code\数据库\大作业\backend\src\main\java\com\recipeapp\controller\RecipeUserController.java
+F:\code\数据库\大作业\backend\src\main\java\com\recipeapp\repository\RecipeRepository.java
+F:\code\数据库\大作业\backend\src\main\java\com\recipeapp\controller\RecipeController.java
+F:\code\数据库\大作业\backend\src\main\java\com\recipeapp\dto\UserDTO.java
+F:\code\数据库\大作业\backend\src\main\java\com\recipeapp\repository\AchievementRepository.java
+F:\code\数据库\大作业\backend\src\main\java\com\recipeapp\repository\UserRepository.java
+F:\code\数据库\大作业\backend\src\main\java\com\recipeapp\entity\RecipeCompletion.java
+F:\code\数据库\大作业\backend\src\main\java\com\recipeapp\repository\UserAchievementRepository.java
